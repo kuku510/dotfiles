@@ -118,4 +118,4 @@ fi
 
 source ~/dotfiles/aliases.sh
 source ~/dotfiles/marco.sh
-
+source ~/dotfiles/pidwait.sh
