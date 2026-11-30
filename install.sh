@@ -1,6 +1,6 @@
 #!/bin/bash
 
-for conf_file in bashrc tmux.conf; do
+for conf_file in bashrc tmux.conf gitconfig; do
 	path="$HOME/.$conf_file"
 	tpath="$HOME/dotfiles/$conf_file"
 
